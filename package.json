@@ -1,0 +1,17 @@
+{
+  "name": "movie-booking-workspace",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "npm --prefix ./Movie-Booking.json run dev",
+    "build": "npm --prefix ./Movie-Booking.json run build",
+    "preview": "npm --prefix ./Movie-Booking.json run preview"
+  },
+  "dependencies": {
+    "axis": "^1.0.0",
+    "firebase": "^12.8.0",
+    "lucide-react": "^0.563.0",
+    "react-hot-toast": "^2.6.0",
+    "react-router-dom": "^7.13.0"
+  }
+}
